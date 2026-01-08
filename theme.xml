@@ -1,0 +1,9 @@
+<theme>
+  <formatVersion>3</formatVersion>
+
+  <!-- base primero -->
+  <include>./base.xml</include>
+
+  <!-- config al final para que SOBREESCRIBA -->
+  <include>./config.xml</include>
+</theme>

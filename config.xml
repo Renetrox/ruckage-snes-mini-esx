@@ -1,0 +1,39 @@
+<!--
+theme name:		snes-mini
+version:		1.3
+author:			ruckage
+-->
+
+<theme>
+	<formatVersion>3</formatVersion>
+
+	<!-- Layout principal (a..x) -->
+	<include>./skins/${LAYOUT}.xml</include>
+
+	<!-- Players: icon / text -->
+	<include>./players/${PLAYERS}.xml</include>
+
+	<!-- Rating: heart / bead -->
+	<include>./rating/${RATING}.xml</include>
+
+	<!-- Background (nombre de xml dentro /background) -->
+	<include>./background/${BACKGROUND}.xml</include>
+
+	<!-- Style/region -->
+	<include>./style/${STYLE}.xml</include>
+
+	<!-- Resolución -->
+	<include>./skins/${RESOLUTION}.xml</include>
+
+	<!-- NTSC/PAL (si tu theme lo usa como setup extra, dejalo opcional)
+	     Si NO lo necesitás, borrá esta línea.
+	-->
+	<!-- <include>./skins/${TVSTD}-setup.xml</include> -->
+
+	<!-- Font size big/small -->
+	<include>./list-font/${LIST_FONT}.xml</include>
+
+	<!-- Alignment left-align / center-align / right-align -->
+	<include>./list-font/${LIST_ALIGN}.xml</include>
+
+</theme>
